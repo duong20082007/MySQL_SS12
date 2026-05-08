@@ -152,4 +152,4 @@ begin
 end // 
 delimiter ;
 
-
+create index idx_posts_created_at on Posts(created_at );
